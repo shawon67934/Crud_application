@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-contact {
+  background-color: #667eea;
+  color: white;
+}
+
+.btn-contact:hover {
+  background-color: #5568d3;
+}
+
+.btn-edit {
+  background-color: #48bb78;
+  color: white;
+}
+
+.btn-edit:hover {
+  background-color: #38a169;
+}
+
+.btn-delete {
+  background-color: #f56565;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #e53e3e;
+}
+
+.btn-view {
+  background-color: #ed8936;
+  color: white;
+}
+
+.btn-view:hover {
+  background-color: #dd6b20;
+}
+
+.btn-submit {
+  background-color: #667eea;
+  color: white;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.btn-submit:hover {
+  background-color: #5568d3;
+}
